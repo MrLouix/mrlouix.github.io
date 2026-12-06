@@ -8,9 +8,9 @@
      Plusieurs balises peuvent coexister, ajoutez simplement une ligne. -->
 <meta name="google-site-verification" content="GAaEaKgw6TPjhHpfPbDPzataNIpmSrgk6QNMH9VLy-o">
 
-<title>MrLouix · Applications</title>
-<meta name="description" content="Les applications et projets de MrLouix.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d50'/%3E%3Ctext x='32' y='43' font-family='system-ui,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3EML%3C/text%3E%3C/svg%3E">
+<title>Louis Punchline · Applications</title>
+<meta name="description" content="Les applications et projets open source de Louis Punchline.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d50'/%3E%3Ctext x='32' y='43' font-family='system-ui,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3ELP%3C/text%3E%3C/svg%3E">
 <style>
   :root {
     --bg: #f6f5f1;
@@ -40,7 +40,7 @@
     color: var(--text);
     font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 56px 24px 40px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 56px 24px 40px; }
 
   header { display: flex; align-items: center; gap: 18px; margin-bottom: 44px; }
   .logo {
@@ -52,29 +52,39 @@
   h1 { margin: 0; font-size: 30px; line-height: 1.15; }
   .tagline { margin: 4px 0 0; color: var(--muted); }
 
+  section + section { margin-top: 44px; }
   h2 {
     margin: 0 0 16px; font-size: 13px; font-weight: 600;
     text-transform: uppercase; letter-spacing: .08em; color: var(--muted);
   }
 
-  .apps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
-  .app {
+  ul { list-style: none; margin: 0; padding: 0; }
+  .card {
     background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-    padding: 20px 22px;
   }
-  .app h3 { margin: 0 0 4px; font-size: 19px; }
-  .app h3 a { color: inherit; text-decoration: none; }
-  .app h3 a:hover { color: var(--accent); }
-  .app p { margin: 0; color: var(--muted); }
+  .card h3 a { color: inherit; text-decoration: none; }
+  .card h3 a:hover { color: var(--accent); }
+  .card p { margin: 0; color: var(--muted); }
+
+  /* Applications avec un site */
+  .apps { display: grid; gap: 14px; }
+  .apps .card { padding: 20px 22px; }
+  .apps h3 { margin: 0 0 4px; font-size: 19px; }
   .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
   .links a {
     font-size: 14px; text-decoration: none; color: var(--accent);
     background: var(--accent-soft); padding: 5px 12px; border-radius: 999px;
   }
   .links a:hover { text-decoration: underline; }
-  .links a:focus-visible, .app h3 a:focus-visible, footer a:focus-visible {
-    outline: 2px solid var(--accent); outline-offset: 2px;
-  }
+
+  /* Autres dépôts */
+  .repos { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+  .repos .card { padding: 14px 16px; display: flex; flex-direction: column; }
+  .repos h3 { margin: 0 0 2px; font-size: 16px; overflow-wrap: anywhere; }
+  .repos p { font-size: 14.5px; line-height: 1.45; flex: 1; }
+  .lang { margin-top: 10px; font-size: 13px; color: var(--muted); }
+
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 
   footer {
     margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line);
@@ -87,39 +97,152 @@
 <div class="wrap">
 
   <header>
-    <div class="logo" aria-hidden="true">ML</div>
+    <div class="logo" aria-hidden="true">LP</div>
     <div>
-      <h1>MrLouix</h1>
-      <p class="tagline">Applications et projets personnels</p>
+      <h1>Louis Punchline</h1>
+      <p class="tagline">Applications et projets open source</p>
     </div>
   </header>
 
   <main>
-    <h2>Applications</h2>
-    <ul class="apps">
+    <section>
+      <h2>Applications</h2>
+      <ul class="apps">
 
-      <li class="app">
-        <h3><a href="/FamilyPlanner/">Family planner</a></h3>
-        <p>Le planning partagé de la famille.</p>
-        <div class="links">
-          <a href="/FamilyPlanner/">Site de l'application</a>
-          <a href="https://github.com/MrLouix/FamilyPlanner">Code source</a>
-        </div>
-      </li>
+        <li class="card">
+          <h3><a href="/FamilyPlanner/">Family planner</a></h3>
+          <p>Application Android pour gérer et partager des agendas familiaux ou professionnels.</p>
+          <div class="links">
+            <a href="/FamilyPlanner/">Site de l'application</a>
+            <a href="https://github.com/MrLouix/FamilyPlanner">Code source</a>
+          </div>
+        </li>
 
-      <!-- Pour ajouter une application, copiez ce bloc au-dessus de ce commentaire :
-      <li class="app">
-        <h3><a href="/NomDuDepot/">Nom de l'appli</a></h3>
-        <p>Une phrase qui décrit l'appli.</p>
-        <div class="links">
-          <a href="/NomDuDepot/">Site de l'application</a>
-          <a href="/NomDuDepot/privacy.html">Confidentialité</a>
-          <a href="https://github.com/MrLouix/NomDuDepot">Code source</a>
-        </div>
-      </li>
-      -->
+        <li class="card">
+          <h3><a href="/Sonorama/">Sonorama</a></h3>
+          <p>Application Android gratuite et open source pour mixer des ambiances sonores en boucle, le temps d'une histoire ou d'une partie de jeu de rôle.</p>
+          <div class="links">
+            <a href="/Sonorama/">Site de l'application</a>
+            <a href="https://github.com/MrLouix/Sonorama">Code source</a>
+          </div>
+        </li>
 
-    </ul>
+        <!-- Pour ajouter une application, copiez ce bloc au-dessus de ce commentaire :
+        <li class="card">
+          <h3><a href="/NomDuDepot/">Nom de l'appli</a></h3>
+          <p>Une phrase qui décrit l'appli.</p>
+          <div class="links">
+            <a href="/NomDuDepot/">Site de l'application</a>
+            <a href="https://github.com/MrLouix/NomDuDepot">Code source</a>
+          </div>
+        </li>
+        -->
+
+      </ul>
+    </section>
+
+    <section>
+      <h2>Autres projets sur GitHub</h2>
+      <ul class="repos">
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/Cooklang_server">Cooklang_server</a></h3>
+          <p>Serveur web pour créer des recettes Cooklang, avec un agent IA intégré.</p>
+          <div class="lang">Python</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/thermo-four">thermo-four</a></h3>
+          <p>Thermomètre de four connecté sur ESP32-S3 : interface web, historique des températures et notifications.</p>
+          <div class="lang">C++</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/CardHospital">CardHospital</a></h3>
+          <p>Jeu de plateau qui simule la vie à l'hôpital.</p>
+          <div class="lang">Dart</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/audio-guest-book">audio-guest-book</a></h3>
+          <p>Livre d'or audio dans un téléphone, pour les mariages.</p>
+          <div class="lang">Python</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/Agent_HE">Agent_HE</a></h3>
+          <p>Agent d'aide à la création de synergies d'huiles essentielles.</p>
+          <div class="lang">Python</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/emoji-picker">emoji-picker</a></h3>
+          <p>Sélecteur d'emoji en surimpression, qui trouve le meilleur emoji pour votre texte.</p>
+          <div class="lang">C#</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/OKF_workspace">OKF_workspace</a></h3>
+          <p>Outil de maintenance de fiches OKF (Open Knowledge Format).</p>
+          <div class="lang">JavaScript</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/Cockpit_server">Cockpit_server</a></h3>
+          <p>Un tableau de bord pour tout piloter.</p>
+          <div class="lang">HTML</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/cockpit-ai">cockpit-ai</a></h3>
+          <p>Moteur qui exécute une série de tâches avec des agents IA en ligne de commande.</p>
+          <div class="lang">JavaScript</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/Claude_pool">Claude_pool</a></h3>
+          <p>File de requêtes envoyées tour à tour à plusieurs agents IA en ligne de commande, avec détection des limites de débit et de session.</p>
+          <div class="lang">Python</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/geo_importer">geo_importer</a></h3>
+          <p>Petite appli pour ranger des fichiers géographiques avec leurs métadonnées dans un .readme.md.</p>
+          <div class="lang">Python</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/MCP-code-RAG">MCP-code-RAG</a></h3>
+          <p>Serveur RAG dédié aux dépôts de code, accessible en MCP.</p>
+          <div class="lang">Python</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/MCP_RAG_server">MCP_RAG_server</a></h3>
+          <p>Base RAG avec étiquetage automatique et accès MCP.</p>
+          <div class="lang">Python</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/ollama_stripe">ollama_stripe</a></h3>
+          <p>SaaS auto-hébergeable qui expose une instance Ollama locale derrière une API publique sécurisée, monétisable et compatible OpenAI.</p>
+          <div class="lang">Python</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/go_MCP">go_MCP</a></h3>
+          <p>Jouez au go contre votre agent IA.</p>
+          <div class="lang">TypeScript</div>
+        </li>
+
+        <li class="card">
+          <h3><a href="https://github.com/MrLouix/competition_IA">competition_IA</a></h3>
+          <p>Empires in the Fog : compétition entre deux IA dans un jeu de stratégie avec brouillard de guerre et diplomatie, via MCP.</p>
+          <div class="lang">Python</div>
+        </li>
+
+      </ul>
+    </section>
   </main>
 
   <footer>
