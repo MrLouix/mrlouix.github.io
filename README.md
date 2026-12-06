@@ -7,7 +7,16 @@ Chaque application garde son propre site dans son dépôt (par exemple
 `https://mrlouix.github.io/FamilyPlanner/`). Cette page sert de point d'entrée
 commun et porte les balises de vérification Google Search Console du domaine.
 
+## Fichiers
+
+- `index.html` : la page en français (`https://mrlouix.github.io/`)
+- `en/index.html` : la page en anglais (`https://mrlouix.github.io/en/`)
+- `style.css` : le style commun aux deux pages
+- `404.html` : la page « introuvable » de tout le domaine, en français et en anglais
+
 ## Ajouter une application
+
+Faire la modification dans les deux pages, `index.html` et `en/index.html`.
 
 Une application avec un site : dans `index.html`, copier le bloc modèle en commentaire dans la liste
 `<ul class="apps">`, puis remplacer le nom, la phrase et les liens.
